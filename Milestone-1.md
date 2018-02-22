@@ -24,8 +24,18 @@ Based on a test set, we found final in sample error to be **(insert number)** an
 In addition, we can look at the final linear regression weight vector to determine which features and class of features have the greatest impact on our prediction. Dividing up into the aforementioned categories, we find the most significant category to be the text features and statistics, while keywords and self-references have the least impact. 
 ![](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/plot%20of%20feature%20weights.JPG)
 Also from this chart, we can observe that there are a couple highly dominant features in the textFeatures category. The 3 largest magnitude weights from our regression are:
-1. global_rate_negative_words, value: 0.8062536105802518)
-2. global_rate_positive_words, value: -0.7546549385199529)
-3. global_subjectivity, value: 0.517688965897024)
+
+
+
+
+
+| Rank        | Feature           | Weight  |
+| ------------- |:-------------:| -----:|
+| 1.      | global_rate_negative_words | 0.80625|
+| 2.      | global_rate_positive_words      |   -0.75465|
+| 3. | global_subjectivity      |    0.51769 |
+
+
+
 
 Which in general suggests the more negative and subjective the article, the greater the number of shares.
