@@ -20,14 +20,9 @@ After experimenting with Lasso, Ridge and Ordinary Least Squares Regressions, we
 We used 10-fold cross validation to evaluate the best hyperparameter to minimize in sample and out of sample error. For our dataset, 0.05 was found to be optimal.
 ![Comparison of the in and out of sample errors for various lambdas](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/ridge_lambda.png)
 ## Results
-Based on a test set, we found final in sample error to be **(insert number)** and out of sample error to be **(insert number)**. **(insert other statistics)** 
 In addition, we can look at the final linear regression weight vector to determine which features and class of features have the greatest impact on our prediction. Dividing up into the aforementioned categories, we find the most significant category to be the text features and statistics, while keywords and self-references have the least impact. 
 ![](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/plot%20of%20feature%20weights.JPG)
 Also from this chart, we can observe that there are a couple highly dominant features in the textFeatures category. The 3 largest magnitude weights from our regression are:
-
-
-
-
 
 | Rank        | Feature           | Weight  |
 | ------------- |:-------------:| -----:|
@@ -35,7 +30,16 @@ Also from this chart, we can observe that there are a couple highly dominant fea
 | 2.      | global_rate_positive_words      |   -0.75465|
 | 3. | global_subjectivity      |    0.51769 |
 
-
-
-
 Which in general suggests the more negative and subjective the article, the greater the number of shares.
+
+### In and Out of Sample Error
+
+Based on randomly selecting a 20% test set from the data, performing our regression 100 times, and averaging together the mean error, mean squared error, and R^2 from each trial we find the following results:
+
+|                    | In Sample | Out of Sample |
+| ------------------ |:----------|:--------------| 
+| Mean Error         | 0.64289   | 0.64976       |
+| Mean Squared Error | 0.75278   | 1.02805       |
+| R^2 score          | 0.12776   | -0.18592      |
+
+These results show us that our data is not linearly correlated. The mean error shows us that our predictions are, on average, off by a factor of 2. The in sample R^2 of 0.13 is very weak and the negative out of sample R^2 shows us even that weak correlation is overfit to the training data and does not generalize to new examples, actually performing worse on average than a weight vector of all zeros. 
