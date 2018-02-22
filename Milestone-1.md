@@ -18,5 +18,14 @@ There are 7 main classes of features in the data:
 After experimenting with Lasso, Ridge and Ordinary Least Squares Regressions, we selected Ridge Regression due to it performing better than OLS and being computationally less taxing than Lasso.
 ## Cross Validation and Hyperparameter selection
 We used 10-fold cross validation to evaluate the best hyperparameter to minimize in sample and out of sample error. For our dataset, 0.05 was found to be optimal.
-![Comparison of the in and out of sample errors for various lambdas](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/ridge_lambda.png)## Results
+![Comparison of the in and out of sample errors for various lambdas](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/ridge_lambda.png)
+## Results
 Based on a test set, we found final in sample error to be **(insert number)** and out of sample error to be **(insert number)**. **(insert other statistics)** 
+In addition, we can look at the final linear regression weight vector to determine which features and class of features have the greatest impact on our prediction. Dividing up into the aforementioned categories, we find the most significant category to be the text features and statistics, while keywords and self-references have the least impact. 
+![](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/plot%20of%20feature%20weights.JPG)
+Also from this chart, we can observe that there are a couple highly dominant features in the textFeatures category. The 3 largest magnitude weights from our regression are:
+1. global_rate_negative_words, value: 0.8062536105802518)
+2. global_rate_positive_words, value: -0.7546549385199529)
+3. global_subjectivity, value: 0.517688965897024)
+
+Which in general suggests the more negative and subjective the article, the greater the number of shares.
