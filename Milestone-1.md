@@ -19,8 +19,12 @@ There are 7 main classes of features in the data:
 ## Linear Regression Model Selection
 After experimenting with Lasso, Ridge and Ordinary Least Squares Regressions, we selected Ridge Regression due to it performing better than OLS and being computationally less taxing than Lasso.
 ## Cross Validation and Hyperparameter selection
-We used 10-fold cross validation to evaluate the best hyperparameter for the weight penalty term. The value of lambda that minimized the out of sample error was selected. For our dataset, ~0.20 was found to be optimal:
+We used 10-fold cross validation to evaluate the best hyperparameter for the weight penalty term. The value of lambda that minimized the out of sample error was selected:
 ![Comparison of the in and out of sample errors for various lambdas](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/ridge_lambda.png)
+After some experimentation, it was discovered that the minimum lambda value was heavily influenced by shuffling the data before the cross validation step. In some instances, a pronounced second minimum even appeared:
+![A second minimum is found for this shuffling](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/ridge_lambda_2min.png)
+To solve this problem, we minimized the cross validation error with respect to lambda using simulated annealing and constantly shuffling the data. For our dataset, a lambda of ~0.17 was found to be optimal:
+![Comparison of the in and out of sample errors for various lambdas](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/min_lambda.png)
 ## Results
 In addition, we can look at the final linear regression weight vector to determine which features and class of features have the greatest impact on our prediction. Dividing up into the aforementioned categories, we find the most significant category to be the text features and statistics, while keywords and self-references have the least impact. 
 ![](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/plot%20of%20feature%20weights.JPG)
@@ -36,12 +40,12 @@ Which in general suggests the more negative and subjective the article, the grea
 
 ### In and Out of Sample Error
 
-Based on randomly selecting a 20% test set from the data, performing our regression 100 times, and averaging together the mean error, mean squared error, and R^2 from each trial we find the following results:
+Based on randomly selecting a 20% test set from the data, performing our regression 100 times, and averaging together the mean error, mean squared error, and R<sup>2</sup> from each trial we find the following results:
 
 |                    | In Sample | Out of Sample |
 | ------------------ |:----------|:--------------| 
 | Mean Error         | 0.64289   | 0.64976       |
 | Mean Squared Error | 0.75278   | 1.02805       |
-| R^2 score          | 0.12776   | -0.18592      |
+| R<sup>2</sup> score          | 0.12776   | -0.18592      |
 
-These results show us that our data is not linearly correlated. The mean error shows us that our predictions are, on average, off by a factor of 2. The in sample R^2 of 0.13 is very weak and the negative out of sample R^2 shows us even that weak correlation is overfit to the training data and does not generalize to new examples, actually performing worse on average than a weight vector of all zeros. 
+These results show us that our data is not linearly correlated. The mean error shows us that our predictions are, on average, off by a factor of 2. The in sample R<sup>2</sup> of 0.13 is very weak and the negative out of sample R<sup>2</sup> shows us even that weak correlation is overfit to the training data and does not generalize to new examples, actually performing worse on average than a weight vector of all zeros. 
