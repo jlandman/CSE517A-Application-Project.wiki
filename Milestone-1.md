@@ -1,9 +1,11 @@
 # Dataset
-## Importance
-Estimating the shares performance of a news article before release primarily has financial benefits. Ad revenue on websites is determined by traffic, which in turn is correlated to shares, our target variable. News sites have direct incentives to optimize the number of shares on their websites.
-## Share nature
-Based on the following plots, we can see our output values are heavily skewed right. As a result, we had much more success developing a classifier for log(shares) rather than number of shares itself.
+## Motivation
+Understanding the factors governing the popularity of online news articles has numerous benefits. Online advertisement revenue is determined by traffic, which in turn is correlated to shares, our target variable. News sites have direct incentives to optimize the number of shares on their websites. Similarly, writers may be interested in practices that increase the popularity of their work.
+## Target Variable: Number of Shares
+The distribution of the target variable in the dataset has a strong positive skew, as evident by the plot below. This posed a serious problem for the development of a linear regression model. The few heavily-shared articles would exert inequitable influence over whatever model and loss function was used. Our solution to this problem was to redefine the target variable from shares to log(shares):
 ![Histogram of the number of times an article was shared](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/target_comparison.png)
+This transformation is arguably more intuitive, since the general magnitude of the number of shares contains about as much useful information as the actual number. As seen in the above graph, this representation is much more symmetric than the original number of shares.
+
 ## Feature description
 There are 7 main classes of features in the data:
 * Numbers of items, such as words, unique words, links, images, etc.
@@ -17,7 +19,7 @@ There are 7 main classes of features in the data:
 ## Linear Regression Model Selection
 After experimenting with Lasso, Ridge and Ordinary Least Squares Regressions, we selected Ridge Regression due to it performing better than OLS and being computationally less taxing than Lasso.
 ## Cross Validation and Hyperparameter selection
-We used 10-fold cross validation to evaluate the best hyperparameter to minimize in sample and out of sample error. For our dataset, 0.05 was found to be optimal.
+We used 10-fold cross validation to evaluate the best hyperparameter for the weight penalty term. The value of lambda that minimized the out of sample error was selected. For our dataset, ~0.20 was found to be optimal:
 ![Comparison of the in and out of sample errors for various lambdas](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_1/graphs/ridge_lambda.png)
 ## Results
 In addition, we can look at the final linear regression weight vector to determine which features and class of features have the greatest impact on our prediction. Dividing up into the aforementioned categories, we find the most significant category to be the text features and statistics, while keywords and self-references have the least impact. 
