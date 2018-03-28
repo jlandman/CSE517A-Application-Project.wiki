@@ -8,11 +8,11 @@ Linear, polynomial, and rbf kernels were selection for comparison due to their c
 ## Parameter Value Selection
 ### Polynomial Kernel
 We used 10-fold cross validation with training set 1 to select the best combination of kernel parameter values for the polynomial kernel. The current implementation of the polynomial kernel take 3 parameters: degree, scale, and offset. The parameter values tested included degrees: 1, 2, 3, and 4 (fit fails for degree=5 due to computational singularity); scales: 1, 2, 3, and 4; offsets: -2, -1, 0, 1, and 2. Some combinations of these parameters produces negative values of the variance of the validation data, these combinations were dropped from consideration.
-![Comparison of the nlpd of different combinations of parameter values](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_2/graphs/poly_error.png)
+![Comparison of the nlpd of different combinations of parameter values](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_2/graphs/poly_error.jpeg)
 The chosen combination (4,4,2) is shown on the plot.
 ### RBF Kernel
 Again, we used 10-fold cross validation with training set 1 to select the best sigma value for the rbf kernel. The values tested included the values from 0 to 1 with a step size of 0.1.
-![Comparison of the nlpd of different parameter values](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_2/graphs/rbf_error.png)
+![Comparison of the nlpd of different parameter values](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_2/graphs/rbf_error.jpeg)
 As seen in the graph, the nlpd value converges to around -9 which is also seen when extending the margins of the graph. Each successive value for sigma changes the nlpd very little. For this reason, a sigma of 1 was chosen.
 ## Final Model Selection
 We used 10-fold cross validation with training set 2 to choose between the linear, polynomial, and rbf kernels. Pairwise t-tests were used to assess the significance of differences between the distributions of nlpd values for each. The polynomial model had significantly lower NLPD values than either of the other models. (Additionally, the distribution of nlpd values from the linear and rbf models were not significantly different.)
