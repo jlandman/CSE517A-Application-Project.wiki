@@ -12,7 +12,7 @@ This was done by applying an Analysis of Variance (ANOVA) test, which compares t
 
 # Results
 
-For each of the four models, 100 trials were conducted with a random 80-20 split into training and test data. The results are shown below:
+For each of the four models, 100 trials were conducted with a random 90-10 split into training and test data. The results are shown below:
 
 ![Gaussian Process Regression Error Results](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_4/graphs/GP.png)
 
@@ -27,3 +27,5 @@ All four models in a single graph:
 ![Gaussian Process Regression Error Results](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_4/graphs/Comparison.png)
 
 # Discussion
+When looking at all four regression methods on one chart, it is immediately apparent that the gaussian process return results with the most noise. When performing the gaussian process, due to computation restrictions, we used a limited sample of 500 data points randomly sampled from the 40,000 we had available. All other methods were run on the full data set. This may explain some of the randomness in the data.
+The best performing method was simple ridge regression, which had a training error between 0.6 and 0.67 and a testing error between 0.64 and 0.66. PCA with 2 components slightly outperformed PCA with 3 components. In general, the error produced by the methods run on all data points were remarkably consistent, even over 100 trials. This suggests how you cut the data into training and testing sets has little effect on the efficacy of these methods and you can expect the results we found here to generalize well to new examples. However, all of these error values are fairly poor. This suggests our data set is quite difficult, and despite our results generalizing well, they may not be very useful, as our error is consistently high.
