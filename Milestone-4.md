@@ -1,6 +1,7 @@
 # Experiment
 
 In this task, we compared the performance of the various machine learning models used throughout the application project:
+
 * Ridge Regression
 * Gaussian Process Regression (GPR)
 * Support Vector Machines (SVM)
