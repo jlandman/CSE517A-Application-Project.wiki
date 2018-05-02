@@ -8,6 +8,8 @@ In this task, we compared the testing and training efficiency of four different 
 * Principal Component Regression (PCR)
     * 2 and 3 Components
 
+# Results
+
 For each model, the wall clock time was recorded for both training and testing over repeated experiments. The mean values of these times is as follows:
 
 
