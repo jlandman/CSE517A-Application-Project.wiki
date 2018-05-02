@@ -42,6 +42,15 @@ Mean Times:
 
 The most striking feature of this experiment is the significant amount of time required by Gaussian Process Regression and SVM. Due to significant computation time, for the gaussian process, we only performed training on 450 samples and tested on 50 samples. Regardless, the regression was outperformed by both Ridge Regression and PCA. For SVM, we evaluated the whole set, but only ran 10 iterations, again due to significant computation time. Both Ridge Regression and PCA run quickly, taking an average of [] and [] to train, respectively and [] and [] to test, respectively. This is significantly faster than the performance of SVM and GP.
 
-One feature of the data that we can observe in PCA and in Ridge regression is a significant peak close to 0 seconds. As part of the [scikit-learn library](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html) we are using, you can select the solver you use to minimize the loss function. Ours is set to "auto", which means the 
+One feature of the data that we can observe in PCA and in Ridge regression is a significant peak close to 0 seconds. As part of the [scikit-learn library](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html) we are using, you can select the solver you use to minimize the loss function. Ours is set to "auto", which means the program can select which solver it feels is the most appropriate for the dataset. As a result, for some problems, it may select a solver that can solve that particular problem quickly, resulting in bimodality in the results.
 
-[Complexities of each method]
+Here are the complexities of each method:
+Ridge Regression: O(n,d) = O(d^2*(n + d))
+Gaussian Processes: O(n,d) = O(n^3)
+SVM with RBF Kernel: O(n,d) = O(max(n,d)  min (n,d)^2)
+PCA: O(n,d) = O(mn log(k) + (m + n)k^2) 
+
+Sources:
+
+Chapelle, Olivier. "Training a support vector machine in the primal." Neural Computation 19.5 (2007): 1155-1178.
+
