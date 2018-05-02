@@ -10,7 +10,7 @@ In this task, we compared the testing and training efficiency of four different 
 
 # Results
 
-For each model, the wall clock time was recorded for both training and testing over repeated experiments. The mean values of these times is as follows:
+For each model, the wall clock time was recorded for both training and testing 100 trials. The plots and mean values of these times are as follows:
 
 
 | ![RidgeTrain](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/Ridge_train.png)  | ![RidgeTest](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/Ridge_test.png) | 
@@ -28,7 +28,15 @@ For each model, the wall clock time was recorded for both training and testing o
 | ![3PCR Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/pca3_train.png)  | ![3PCR Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/pca3_test.png) | 
 |:---:|:---:|
 
-A comparison of the average training and testing times:
+Mean Times:
+
+|Method: |Training: |Testing: |
+|Ridge   |          |         |
+|GP      |          |         |
+|SVM     |          |         |
+|PCA 2   |          |         |
+|PCA 3   |          |         |
+|:------:|:--------:|:-------:|
 
 # Discussion
 
