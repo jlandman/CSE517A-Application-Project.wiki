@@ -19,13 +19,18 @@ For each model, the wall clock time was recorded for both training and testing o
 | ![SVM Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/SVM_train.png)  | ![SVM Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/SVM_test.png) | 
 |:---:|:---:|
 
-| ![PCR Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/PCR_train.png)  | ![PCR Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/PCR_test.png) | 
+| ![2PCR Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/pca2_train.png)  | ![2PCR Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/pca2_test.png) | 
 |:---:|:---:|
 
+| ![3PCR Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/pca3_train.png)  | ![3PCR Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/pca3_test.png) | 
+|:---:|:---:|
 
+A comparison of the average training and testing times:
 
 # Discussion
 
 The most striking feature of this experiment is the significant amount of time required by Gaussian Process Regression.
+
+Normal distribution assumption may not be good
 
 [Complexities of each method]
