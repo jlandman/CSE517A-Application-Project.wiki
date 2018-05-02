@@ -8,7 +8,7 @@ In this task, we compared the performance of the various machine learning models
 * Principal Component Regression (PCR)
     * 2 and 3 Components
 
-This was done by applying an Analysis of Variance (ANOVA) test, which compares the means of multiple populations. ANOVA was used to compare the means absolute error (MAE) of each of the models.
+This was done by applying an independent t-test, which compares the distributions of two independent populations. These tests were used to compare the mean absolute error (MAE) of each of the models on test data.
 
 # Results
 
@@ -25,6 +25,16 @@ For each of the four models, 100 trials were conducted with a random 90-10 split
 All four models in a single graph:
 
 ![Gaussian Process Regression Error Results](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_4/graphs/Comparison.png)
+
+
+. | *Ridge*| *GPR* | *SVM* | *2PCR* | *3PCR*
+--- | --- | --- | --- | --- | ---
+*Ridge* | X | (0,0) | 0 | 0 | 0
+*GPR* | X | X | 0 | 0 | 0
+*SVM* | X | X | X | 5 | 6
+*2PCR* | X | X | X | X | 6
+*3PCR* | X | X | X | X | X
+
 
 # Discussion
 When looking at all four regression methods on one chart, it is immediately apparent that the gaussian process return results with the most noise. When performing the gaussian process, due to computation restrictions, we used a limited sample of 500 data points randomly sampled from the 40,000 we had available. All other methods were run on the full data set. This may explain some of the randomness in the data.
