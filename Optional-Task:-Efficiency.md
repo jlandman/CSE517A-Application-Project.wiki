@@ -2,14 +2,27 @@
 
 In this task, we compared the testing and training efficiency of four different machine learning models examined over the course of the application project:
 
-Ridge Regression
-Gaussian Process Regression
-Support Vector Machines
-Dimensionality Reduction (PCA)
+* Ridge Regression
+* Gaussian Process Regression (GPR)
+* Support Vector Machines (SVM)
+* Principal Component Regression (PCR)
 
-For each model, the wall clock time was recorded for both training and testing. The mean values of these times follows:
+For each model, the wall clock time was recorded for both training and testing over repeated experiments. The mean values of these times is as follows:
 
-[graph]
+
+| ![RidgeTrain](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/Ridge_train.png)  | ![RidgeTest](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/Ridge_test.png) | 
+|:---:|:---:|
+
+| ![GPR Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/GP_train.png)  | ![GPR Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/GP_test.png) | 
+|:---:|:---:|
+
+| ![SVM Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/SVM_train.png)  | ![SVM Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/SVM_test.png) | 
+|:---:|:---:|
+
+| ![PCR Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/PCR_train.png)  | ![PCR Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/PCR_test.png) | 
+|:---:|:---:|
+
+
 
 # Discussion
 
