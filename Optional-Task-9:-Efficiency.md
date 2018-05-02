@@ -30,18 +30,18 @@ For each model, the wall clock time was recorded for both training and testing 1
 
 Mean Times:
 
-|Method: |Training: |Testing: |
-|Ridge   |          |         |
-|GP      |          |         |
-|SVM     |          |         |
-|PCA 2   |          |         |
-|PCA 3   |          |         |
+|Method  |Training  |Testing  |
 |:------:|:--------:|:-------:|
+|Ridge   |-         |-        |
+|GP      |-         |-        |
+|SVM     |-         |-        |
+|PCA 2   |-         |-        |
+|PCA 3   |-         |-        |
 
 # Discussion
 
-The most striking feature of this experiment is the significant amount of time required by Gaussian Process Regression.
+The most striking feature of this experiment is the significant amount of time required by Gaussian Process Regression and SVM. Due to significant computation time, for the gaussian process, we only performed training on 450 samples and tested on 50 samples. Regardless, the regression was outperformed by both Ridge Regression and PCA. For SVM, we evaluated the whole set, but only ran 10 iterations, again due to significant computation time. Both Ridge Regression and PCA run quickly, taking an average of [] and [] to train, respectively and [] and [] to test, respectively. This is significantly faster than the performance of SVM and GP.
 
-Normal distribution assumption may not be good
+One feature of the data that we can observe in PCA and in Ridge regression is a significant peak close to 0 seconds. As part of the [scikit-learn library](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html) we are using, you can select the solver you use to minimize the loss function. Ours is set to "auto", which means the 
 
 [Complexities of each method]
