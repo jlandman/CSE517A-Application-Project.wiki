@@ -26,13 +26,14 @@ All four models in a single graph:
 
 ![Gaussian Process Regression Error Results](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_4/graphs/Comparison.png)
 
+Pairwise t-tests were performed for the test error of each model. The table below contains the t-statistic and p-value for each pair:
 
-. | *Ridge*| *GPR* | *SVM* | *2PCR* | *3PCR*
+(? , ?) | *Ridge*| *GPR* | *SVM* | *2PCR* | *3PCR*
 --- | --- | --- | --- | --- | ---
-*Ridge* | X | (0,0) | 0 | 0 | 0
-*GPR* | X | X | 0 | 0 | 0
-*SVM* | X | X | X | 5 | 6
-*2PCR* | X | X | X | X | 6
+*Ridge* | X | (-9.4 , 2.7e-19) | (? , ?) | (-46 , 4.6e-109) | (-30 , 7.5e-76)
+*GPR* | X | X | (? , ?) | (1.0 , 0.32) | (3.63 , 3.5e-4)
+*SVM* | X | X | X | (? , ?) | (? , ?)
+*2PCR* | X | X | X | X | (10 , 2.2e-19)
 *3PCR* | X | X | X | X | X
 
 
