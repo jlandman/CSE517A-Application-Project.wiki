@@ -1,4 +1,4 @@
-Experiment
+# Experiment
 
 In this task, we compared the testing and training efficiency of four different machine learning models examined over the course of the application project:
 
@@ -11,7 +11,7 @@ For each model, the wall clock time was recorded for both training and testing. 
 
 [graph]
 
-Discussion
+# Discussion
 
 The most striking feature of this experiment is the significant amount of time required by Gaussian Process Regression.
 
