@@ -30,9 +30,9 @@ Pairwise t-tests were performed for the test error of each model. The table belo
 
 (? , ?) | *Ridge*| *GPR* | *SVM* | *2-PCR* | *3-PCR*
 --- | --- | --- | --- | --- | ---
-*Ridge* | X | (-9.4 , 2.7e-19) | (? , ?) | (-46 , 4.6e-109) | (-30 , 7.5e-76)
-*GPR* | X | X | (? , ?) | (1.0 , 0.32) | (3.63 , 3.5e-4)
-*SVM* | X | X | X | (? , ?) | (? , ?)
+*Ridge* | X | (-9.4 , 2.7e-19) | (-36 , 4.8e-62) | (-46 , 4.6e-109) | (-30 , 7.5e-76)
+*GPR* | X | X | (0.21 , 0.83) | (1.0 , 0.32) | (3.63 , 3.5e-4)
+*SVM* | X | X | X | (0.57 , 0.56) | (4.66 , 9.0e-6)
 *2-PCR* | X | X | X | X | (10 , 2.2e-19)
 *3-PCR* | X | X | X | X | X
 
