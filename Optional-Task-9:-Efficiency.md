@@ -38,6 +38,18 @@ Mean Times:
 |PCA 2   |-         |-        |
 |PCA 3   |-         |-        |
 
+
+Pairwise t-tests were performed for the total time taken by each model. The table below contains the t-statistic and p-value for each pair:
+
+(T , p) | *Ridge*| *GPR* | *SVM* | *2PCR* | *3PCR*
+--- | --- | --- | --- | --- | ---
+*Ridge* | X | (-38 , 4.9e-96) | (? , ?) | (14 , 2.0e-32) | (-16 , 2.6e-37)
+*GPR* | X | X | (? , ?) | (42 , 2.6e-105) | (43 , 4.2e-106)
+*SVM* | X | X | X | (? , ?) | (? , ?)
+*2PCR* | X | X | X | X | (2.5 , 0.014)
+*3PCR* | X | X | X | X | X
+
+
 # Discussion
 
 The most striking feature of this experiment is the significant amount of time required by Gaussian Process Regression and SVM. Due to significant computation time, for the gaussian process, we only performed training on 450 samples and tested on 50 samples. Regardless, the regression was outperformed by both Ridge Regression and PCA. For SVM, we evaluated the whole set, but only ran 10 iterations, again due to significant computation time. Both Ridge Regression and PCA run quickly, taking an average of [] and [] to train, respectively and [] and [] to test, respectively. This is significantly faster than the performance of SVM and GP.
