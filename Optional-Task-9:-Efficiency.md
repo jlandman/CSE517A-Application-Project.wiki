@@ -43,9 +43,9 @@ Pairwise t-tests were performed for the total time taken by each model. The tabl
 
 (T , p) | *Ridge*| *GPR* | *SVM* | *2PCR* | *3PCR*
 --- | --- | --- | --- | --- | ---
-*Ridge* | X | (-38 , 4.9e-96) | (? , ?) | (14 , 2.0e-32) | (-16 , 2.6e-37)
-*GPR* | X | X | (? , ?) | (42 , 2.6e-105) | (43 , 4.2e-106)
-*SVM* | X | X | X | (? , ?) | (? , ?)
+*Ridge* | X | (-38 , 4.9e-96) | (-260 , 5.5e-152) | (14 , 2.0e-32) | (-16 , 2.6e-37)
+*GPR* | X | X | (-270 , 4.2e-166) | (42 , 2.6e-105) | (43 , 4.2e-106)
+*SVM* | X | X | X | (260 , 5.5e-152) | (260 , 5.5e-152)
 *2PCR* | X | X | X | X | (2.5 , 0.014)
 *3PCR* | X | X | X | X | X
 
