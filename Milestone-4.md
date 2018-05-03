@@ -18,6 +18,8 @@ For each of the five models, 100 trials were conducted with a random 90-10 split
 
 ![Gaussian Process Regression Error Results](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_4/graphs/Ridge.png)
 
+![Gaussian Process Regression Error Results](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_4/graphs/SVM.png)
+
 ![Gaussian Process Regression Error Results](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_4/graphs/pca2.png)
 
 ![Gaussian Process Regression Error Results](https://github.com/jlandman/CSE517A-Application-Project/blob/master/milestone_4/graphs/pca3.png)
