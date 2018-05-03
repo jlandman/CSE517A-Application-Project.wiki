@@ -30,13 +30,13 @@ For each model, the wall clock time was recorded for both training and testing 1
 
 Mean Times:
 
-|Method  |Training  |Testing  |
+|Method  |Training Time (s)  |Testing Time (s)  |
 |:------:|:--------:|:-------:|
-|Ridge   |-         |-        |
-|GP      |-         |-        |
+|Ridge   |0.0150    |0.2197   |
+|GPR*     |0.1714    |0.0497   |
 |SVM     |-         |-        |
-|PCA 2   |-         |-        |
-|PCA 3   |-         |-        |
+|2-PCR   |0.0123    |0.0063   |
+|3-PCR   |0.0090    |0.0078   |
 
 
 Pairwise t-tests were performed for the total time taken by each model. The table below contains the t-statistic and p-value for each pair:
