@@ -57,12 +57,14 @@ The most striking feature of this experiment is the significant amount of time r
 One feature of the data that we can observe in PCA and in Ridge regression is a significant peak close to 0 seconds. As part of the [scikit-learn library](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html) we are using, you can select the solver you use to minimize the loss function. Ours is set to "auto", which means the program can select which solver it feels is the most appropriate for the dataset. As a result, for some problems, it may select a solver that can solve that particular problem quickly, resulting in bimodality in the results.
 
 Here are the complexities of each method:
-Ridge Regression: O(n,d) = O(d^2*(n + d))
-Gaussian Processes: O(n,d) = O(n^3)
-SVM with RBF Kernel: O(n,d) = O(max(n,d)  min (n,d)^2)
-PCA: O(n,d) = O(mn log(k) + (m + n)k^2) 
+* Ridge Regression: O(n,d) = O(d^2*(n + d))
+* Gaussian Processes: O(n,d) = O(n^3)
+* SVM with RBF Kernel: O(n,d) = O(max(n,d)  min (n,d)^2)
+* PCA: O(n,d) = O(nd log(k) + (d + n)k^2) (where k is number of principle components)
 
 Sources:
 
-Chapelle, Olivier. "Training a support vector machine in the primal." Neural Computation 19.5 (2007): 1155-1178.
+* Chapelle, Olivier. "Training a support vector machine in the primal." Neural Computation 19.5 (2007): 1155-1178.
+* Halko et al. "Finding Structure With Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions" (2010)
+
 
