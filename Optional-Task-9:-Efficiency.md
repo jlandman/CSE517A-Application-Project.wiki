@@ -19,7 +19,7 @@ For each model, the wall clock time was recorded for both training and testing 1
 | ![GPR Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/GP_train.png)  | ![GPR Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/GP_test.png) | 
 |:---:|:---:|
 
-| ![SVM Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/SVM_train.png)  | ![SVM Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/SVM_test.png) | 
+| ![SVM Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/SVM_train.png)  | ![SVM Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/svm_test.png) | 
 |:---:|:---:|
 
 | ![2PCR Train](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/pca2_train.png)  | ![2PCR Test](https://github.com/jlandman/CSE517A-Application-Project/blob/master/optional_9/graphs/pca2_test.png) | 
